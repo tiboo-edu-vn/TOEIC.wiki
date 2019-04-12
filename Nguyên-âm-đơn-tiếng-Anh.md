@@ -121,3 +121,6 @@ _<span style="font-weight: 400;">- boots /buːts/: giày ống</span>_
 *   <span style="font-weight: 400;">Hãy tập phát âm các từ đơn, rồi kết hợp thành câu, bạn có thể tự đọc tự ghi âm để xem lại phát âm của mình. Đừng bao giờ nghĩ là mình đọc thế là quá chuẩn rồi nhé, không nên đâu!</span>
 
 <span style="font-weight: 400;">Nói thì dễ, làm mới khó. Chỉ cần bạn không nản lòng, quyết tâm học, kiên trì đến cùng thì không gì là không thể. Chúc bạn có buổi học vui vẻ cùng **Tiboo**, chúc bạn sớm trở thành “master” tiếng Anh nhé!</span>
+
+***
+* Nguồn: [Nguyên âm đơn trong tiếng Anh](https://tiboo.edu.vn/nguyen-am-don-va-cach-doc-trong-tieng-anh/)
