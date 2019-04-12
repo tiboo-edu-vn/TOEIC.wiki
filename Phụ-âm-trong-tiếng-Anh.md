@@ -1,4 +1,4 @@
-<span style="font-weight: 400;">Trong tiếng Anh, có 26 ký tự nhưng có đến 44 âm, đa số trong đó bao gồm</span> **các phụ âm cơ bản nhất** <span style="font-weight: 400;">mà không thể thiếu trong bất kỳ một từ vựng nào. Giống như tiếng Việt, các phụ âm cơ bản trong</span> **tiếng Anh** <span style="font-weight: 400;">vô cùng dễ [phát âm](/phat-am-tieng-anh/), tuy nhiên, đôi lúc vì quá dễ khiến người học thường chủ quan dẫn đến những sai lầm cơ bản không nên có. Chúng ta cùng nhau tìm hiểu về cách phát âm chuẩn, tự nhiên như người bản ngữ của các phụ âm trong tiếng Anh nhé!</span>
+<span style="font-weight: 400;">Trong tiếng Anh, có 26 ký tự nhưng có đến 44 âm, đa số trong đó bao gồm</span> **các phụ âm cơ bản nhất** <span style="font-weight: 400;">mà không thể thiếu trong bất kỳ một từ vựng nào. Giống như tiếng Việt, các phụ âm cơ bản trong</span> **tiếng Anh** <span style="font-weight: 400;">vô cùng dễ [phát âm](https://tiboo.edu.vn/phat-am-tieng-anh/), tuy nhiên, đôi lúc vì quá dễ khiến người học thường chủ quan dẫn đến những sai lầm cơ bản không nên có. Chúng ta cùng nhau tìm hiểu về cách phát âm chuẩn, tự nhiên như người bản ngữ của các phụ âm trong tiếng Anh nhé!</span>
 
 ## **Phụ âm là gì?**
 
@@ -144,8 +144,11 @@
 *   <span style="font-weight: 400;">Nhẹ nhàng mím môi, môi trên và môi dưới chạm nhau. Vị trí lưỡi ở bên trong giống âm “m” trong tiếng Việt.</span>
 *   <span style="font-weight: 400;">Đẩy hơi qua mũi, hơi sẽ không đi ra từ miệng. Dây thanh quản rung khi phát âm.</span>
 
-> _**Xem thêm: ** [Nguyên âm đôi](/nguyen-am-doi-cach-doc-trong-tieng-anh/ "nguyên âm đôi")_ [Nguyên âm đơn](/nguyen-am-don-va-cach-doc-trong-tieng-anh/ "nguyên âm đơn")
+> _**Xem thêm: ** [Nguyên âm đôi](https://github.com/tiboo-edu-vn/TOEIC/wiki/Nguy%C3%AAn-%C3%A2m-%C4%91%C3%B4i-trong-ti%E1%BA%BFng-Anh "nguyên âm đôi")_ [Nguyên âm đơn](https://github.com/tiboo-edu-vn/TOEIC/wiki/Nguy%C3%AAn-%C3%A2m-%C4%91%C6%A1n-ti%E1%BA%BFng-Anh "nguyên âm đơn")
 
 ## **Tổng kết**
 
-[**Tiboo**](/) <span style="font-weight: 400;">mong rằng sau bài viết này, các bạn đã có sự cải thiện và phát hiện các lỗi sai mà mình đã mắc phải trước đó. Phát âm tiếng Anh không khó, nhưng cũng không dễ nếu như bạn không chú tâm vào các kiến thức cơ bản, nền tảng. Cuối cùng, chúc các bạn có buổi học vui vẻ, bổ ích, sớm trở thành “</span>**master”** <span style="font-weight: 400;">tiếng Anh nhé!</span>
+[**Tiboo**](https://github.com/tiboo-edu-vn) <span style="font-weight: 400;">mong rằng sau bài viết này, các bạn đã có sự cải thiện và phát hiện các lỗi sai mà mình đã mắc phải trước đó. Phát âm tiếng Anh không khó, nhưng cũng không dễ nếu như bạn không chú tâm vào các kiến thức cơ bản, nền tảng. Cuối cùng, chúc các bạn có buổi học vui vẻ, bổ ích, sớm trở thành “</span>**master”** <span style="font-weight: 400;">tiếng Anh nhé!</span>
+
+***
+Nguồn: [Phụ âm trong tiếng Anh](https://tiboo.edu.vn/phu-am-tieng-anh/)
